@@ -2,7 +2,7 @@
 
 html {
   font-size: 10px;
-  font-family: "Open Sans", sans-serif;
+  font-family: comic sans ms, sans-serif, cursive, monospace;
 }
 
 h1 {
@@ -18,13 +18,13 @@ li {
 }
 
 html {
-  background-color: #00539f;
+  background-color: #B8D5FF;
 }
 
 body {
   width: 600px;
   margin: 0 auto;
-  background-color: #ff9500;
+  background-color:#FFA200;
   padding: 0 20px 20px 20px;
   border: 5px solid black;
 }
@@ -32,8 +32,8 @@ body {
 h1 {
   margin: 0;
   padding: 20px 0;
-  color: #00539f;
-  text-shadow: 3px 3px 1px black;
+  color:#12008A;
+  text-shadow: 3px 3px 1px #1A0000;
 }
 
 img {
